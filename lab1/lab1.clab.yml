@@ -1,0 +1,13 @@
+name: lab1
+topology:
+  nodes:
+    r1:
+      kind: linux
+      image: alpine:latest
+      cmd: tail -f /dev/null
+    r2:
+      kind: linux
+      image: alpine:latest
+      cmd: tail -f /dev/null
+  links:
+    - endpoints: ["r1:eth1", "r2:eth1"]
