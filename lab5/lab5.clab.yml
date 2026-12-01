@@ -1,0 +1,17 @@
+name: lab5
+topology:
+  nodes:
+    r1:
+      kind: linux
+      image: quay.io/frrouting/frr:10.2.1
+    r2:
+      kind: linux
+      image: quay.io/frrouting/frr:10.2.1
+    r3:
+      kind: linux
+      image: quay.io/frrouting/frr:10.2.1
+  links:
+    - endpoints: ["r1:eth1", "r2:eth1"]
+    - endpoints: ["r2:eth2", "r3:eth1"]
+
+
